@@ -9,8 +9,6 @@ description: This file explains the world before DNA or protein, RNA world, RNA 
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/220e3959a60d0fa71788508df2d6dbca_lecture6.pdf
 file_size: 1770074
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -5,8 +5,6 @@ description: This is a supporting file to be used for the programming component 
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/af437aa79040a4c18922cd6ca9159491_ACE2.txt
 file_size: 32360
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

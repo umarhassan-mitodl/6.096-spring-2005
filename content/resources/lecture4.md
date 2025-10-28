@@ -8,8 +8,6 @@ description: 'This file explains sequence motifs, motifs and profile matrices, t
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/225cab6df63ae2275c888edb9865a598_lecture4.pdf
 file_size: 486943
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

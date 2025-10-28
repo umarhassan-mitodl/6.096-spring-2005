@@ -5,8 +5,6 @@ description: This file explains early evolution, the last 3.5 billion years, phy
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/500e617100543090b65834cebfa2ae12_lecture9.pdf
 file_size: 416178
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

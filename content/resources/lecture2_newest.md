@@ -4,8 +4,6 @@ description: ''
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/5dc82f9573e2f40bedf4b27e6d9787d5_lecture2_newest.pdf
 file_size: 596452
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -5,8 +5,6 @@ description: This file explains microarray technology, clustering gene expressio
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/3564988b951b8604e78b985511775492_lecture12.pdf
 file_size: 3000770
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

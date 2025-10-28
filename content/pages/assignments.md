@@ -2,8 +2,6 @@
 content_type: page
 description: This assignments section provides information on the assigned problem
   sets and the associated dataset for to implement the algorithms using python.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection
@@ -15,7 +13,7 @@ video_metadata:
   youtube_id: null
 ---
 
-A programming component was included in several of the problem sets. For those problem sets, data sets were given and the students were asked to implement their algorithms using python. To learn more about python, you can visit their [Web site](http://python.org/).
+A programming component was included in several of the problem sets. For those problem sets, data sets were given and the students were asked to implement their algorithms using python. To learn more about python, you can visit their {{% resource_link "f6b36a1f-96db-4623-bdc9-2ebafcbae2ee" "Web site" %}}.
 
 Problem Set 1 ({{% resource_link d6ea3c01-6d7b-a27e-a947-7611dd63f4b7 "PDF" %}})
 

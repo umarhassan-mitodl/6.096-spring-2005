@@ -6,8 +6,6 @@ description: This file explains challenges in computational biology including bi
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/8d52690ff17ed77873ce923c07973b58_lecture3.pdf
 file_size: 1228972
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

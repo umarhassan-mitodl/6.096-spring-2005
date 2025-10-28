@@ -5,8 +5,6 @@ description: This is a supporting file for the programming component of the prob
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/8b1f2f3b043324908a1f9796f110c743_code.txt
 file_size: 5414
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

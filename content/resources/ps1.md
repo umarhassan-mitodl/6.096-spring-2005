@@ -5,8 +5,6 @@ description: This file includes problems on exhaustive search, content-based add
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/d6ea3c016d7ba27ea9477611dd63f4b7_ps1.pdf
 file_size: 63968
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

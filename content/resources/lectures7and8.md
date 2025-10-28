@@ -6,8 +6,6 @@ description: This file explains computational model (simple Markov models, hidde
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/4141d8b0b5f9b17007120a5a0abad2df_lectures7and8.pdf
 file_size: 663123
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

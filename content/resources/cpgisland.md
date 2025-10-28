@@ -5,8 +5,6 @@ description: This is a supporting file for the programming component of the prob
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/c5f62c008b4bc6b37ffc1bed55cc048e_cpgisland.txt
 file_size: 10240
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

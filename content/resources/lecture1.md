@@ -5,8 +5,6 @@ description: 'This file includes the introduction to challenges in computational
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/b46c798d787c6aa54f84c5377a566aba_lecture1.pdf
 file_size: 507767
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

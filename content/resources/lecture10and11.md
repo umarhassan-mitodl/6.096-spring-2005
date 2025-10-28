@@ -6,8 +6,6 @@ description: This file explains genome correspondence, chromosome evolution, gen
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/5921c43960f73b1909cf2cd0ecab65b9_lecture10and11.pdf
 file_size: 1449578
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

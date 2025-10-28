@@ -5,8 +5,6 @@ description: This is a supporting file for the programming component of the prob
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/a0ef059f16e4b17da115b1319f852565_clustalw.txt
 file_size: 5287
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

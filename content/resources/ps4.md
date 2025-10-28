@@ -5,8 +5,6 @@ description: This file includes a list of items to be considered to write a smal
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/031761a789596914b8ca9ad17f5d1fc7_ps4.pdf
 file_size: 37790
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -2,8 +2,6 @@
 content_type: page
 description: This lecture notes section provides information on a selection of lecture
   notes that approximate chronologically the topics and themes listed on the calendar.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

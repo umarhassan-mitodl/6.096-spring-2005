@@ -5,8 +5,6 @@ description: This file includes problems on rapid database search, Gibbs samplin
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/7bdda4b22374cd6afec21164c494c7f7_ps2.pdf
 file_size: 60051
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

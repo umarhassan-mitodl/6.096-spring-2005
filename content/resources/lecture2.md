@@ -5,8 +5,6 @@ description: This file explains setup, the BLAST algorithm, BLAST extensions, su
 file: /courses/6-096-algorithms-for-computational-biology-spring-2005/443a6b7a84e47e24c37be28763b936ff_lecture2.pdf
 file_size: 2173502
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
